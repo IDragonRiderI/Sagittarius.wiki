@@ -4,9 +4,9 @@ On some places, especially on authentication servers, you may want to freeze pla
 The affected lines will be listed here. Please note that you **cannot** simply copy and paste the contents as your configuration may have other values inbetween.
 ```
 [player]
-gamemode = "CREATIVE"
+gamemode = "SPECTATOR"
 # This will remove the player's hotbar.
-tablistGamemode = "SPECTATOR"
+tablistGamemode = "CREATIVE"
 # Disallow the ability to toggle their flight mode
 allowFly = false
 # And force them to spawn with fly-mode enabled.
